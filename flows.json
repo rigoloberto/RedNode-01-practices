@@ -24,6 +24,14 @@
         "env": []
     },
     {
+        "id": "60d31d794b2ffee1",
+        "type": "tab",
+        "label": "Flow 4",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "edee65f9ee34e74e",
         "type": "ui-base",
         "name": "My Dashboard",
@@ -1010,6 +1018,68 @@
         "y": 540,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "d894ba7f5d4e89ed",
+        "type": "inject",
+        "z": "60d31d794b2ffee1",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 100,
+        "wires": [
+            [
+                "b10e9077186491d4"
+            ]
+        ]
+    },
+    {
+        "id": "3274689e18e89ff5",
+        "type": "debug",
+        "z": "60d31d794b2ffee1",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "b10e9077186491d4",
+        "type": "random",
+        "z": "60d31d794b2ffee1",
+        "name": "",
+        "low": 1,
+        "high": 10,
+        "inte": "true",
+        "property": "payload",
+        "x": 300,
+        "y": 100,
+        "wires": [
+            [
+                "3274689e18e89ff5"
+            ]
         ]
     }
 ]
